@@ -1,7 +1,7 @@
 kotlin-examples
 ===============
 
-Kotlin examples for beginners
+Kotlin examples for beginners. 
 ## Simple Kotlin Example – Even or Odd
 
 ```kotlin
